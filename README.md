@@ -117,10 +117,6 @@ src-tauri/src/
 
 ## Documentation
 
-- [Architecture](docs/architecture.md)
-- [View contracts](docs/ui/view-contracts.md)
-- [Implementation status](docs/implementation-status.md)
-- [Technical debt](docs/tech-debt.md)
 - [GitHub Pages deployment](docs/deployment.md)
 - [Contributing](CONTRIBUTING.md)
 - [Security policy](SECURITY.md)

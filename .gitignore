@@ -41,3 +41,4 @@ src-tauri/gen/
 # ── Misc ──
 *.tsbuildinfo
 .scratch/
+.local/
