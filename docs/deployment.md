@@ -1,10 +1,10 @@
 # GitHub Pages deployment
 
-VDJ Manager is a Windows desktop application. Its GitHub Pages site runs the deterministic in-memory demo so visitors can explore the interface without Tauri or access to local files.
+VDJ Manager is a Windows desktop application. The GitHub Pages site runs the deterministic in-memory demo so you can explore the interface without Tauri and without access to local files.
 
 The `Pages` workflow verifies the frontend, builds with `/vdj-manager/` as the base path, uploads `dist`, and deploys it through GitHub Actions. The `.env.pages` file enables demo mode for that build.
 
-Local production check:
+To check the production demo locally, run:
 
 ```powershell
 bun run build:pages

@@ -1,8 +1,8 @@
-# Security Policy
+# Security policy
 
-## Reporting a vulnerability
+## Report a vulnerability
 
-Please report security issues through GitHub's private vulnerability reporting feature. Do not open a public issue for an undisclosed vulnerability.
+Report security issues through GitHub's private vulnerability reporting. Do not open a public issue for an undisclosed vulnerability.
 
 Include the affected version, reproduction steps, impact, and any suggested mitigation. Avoid attaching real VirtualDJ databases, music paths, or other private library data.
 

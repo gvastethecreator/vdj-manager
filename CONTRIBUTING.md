@@ -1,25 +1,27 @@
 # Contributing
 
-Thanks for helping improve VDJ Manager. Keep changes focused, preserve the write-safety contracts, and use English for product and documentation copy.
+Keep pull requests focused. Preserve the write-safety contracts. Use English for product and documentation copy.
 
-## Local setup
+## Set up a local workspace
 
 You need Windows, Bun 1.x, Rust with the MSVC toolchain, and the Tauri prerequisites.
+
+Install dependencies and start the native app:
 
 ```powershell
 bun install
 bun run tauri dev
 ```
 
-Use the in-memory demo for frontend work:
+For frontend work, open the in-memory demo. The demo does not access VirtualDJ files:
 
 ```text
 http://127.0.0.1:3000/?demo&page=dashboard&state=problem
 ```
 
-The demo does not access VirtualDJ files.
+## Check your changes before a pull request
 
-## Before a pull request
+Run these commands:
 
 ```powershell
 bun run verify
@@ -27,4 +29,4 @@ cargo test --manifest-path src-tauri/Cargo.toml
 cargo clippy --manifest-path src-tauri/Cargo.toml --all-targets --all-features -- -D warnings
 ```
 
-Do not weaken backup, optimistic concurrency, atomic commit, no-clobber, journal, lease, or recovery behavior. Add the smallest relevant regression test when behavior changes.
+Do not weaken backup, optimistic concurrency, atomic commit, no-clobber, journal, lease, or recovery behavior. When behavior changes, add the smallest relevant regression test.

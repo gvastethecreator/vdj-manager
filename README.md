@@ -14,12 +14,14 @@
 </p>
 
 <p align="center">
-  A safety-first desktop workspace for exploring, verifying, and maintaining VirtualDJ 8+ libraries.
+  A desktop workspace for exploring, verifying, and maintaining VirtualDJ 8+ libraries, with protected writes.
   <br />
   <a href="https://gvastethecreator.github.io/vdj-manager/"><strong>Explore the in-memory web demo</strong></a>
 </p>
 
 ## Product tour
+
+These screenshots show the main workspaces:
 
 | Prioritized dashboard                                                                                                           | Dense library browser                                                                                                      |
 | ------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
@@ -30,7 +32,7 @@
 ## What it does
 
 - Prioritizes broken references, pending recovery, and checks that have not run.
-- Browses songs, playlists, history, metadata, cues, and waveforms in a unified workspace.
+- Browses songs, playlists, history, metadata, cues, and waveforms in one workspace.
 - Finds missing files, moved tracks, duplicates, and unindexed files.
 - Previews rename, move, and batch tag operations before execution.
 - Edits VirtualDJ settings, pads, and mappers with dirty/save/revert protection.
@@ -43,12 +45,14 @@ The native application supports Windows at a minimum window size of 1180×720. T
 
 Install Bun 1.x, Rust with the MSVC toolchain, and the [Tauri Windows prerequisites](https://v2.tauri.app/start/prerequisites/).
 
+Then run:
+
 ```powershell
 bun install
 bun run tauri dev
 ```
 
-For frontend-only work:
+For frontend-only work, run:
 
 ```powershell
 bun run dev
@@ -63,6 +67,8 @@ http://127.0.0.1:3000/?demo&page=dashboard&recovery=manual
 ```
 
 ## Commands
+
+Use these commands from the repository root:
 
 | Command | Purpose |
 | --- | --- |
@@ -80,7 +86,7 @@ http://127.0.0.1:3000/?demo&page=dashboard&recovery=manual
 
 Bun is part of the project contract: tests import `bun:test`, and Tauri invokes Bun from its development and build hooks.
 
-## Architecture
+## Layout
 
 ```text
 src/
