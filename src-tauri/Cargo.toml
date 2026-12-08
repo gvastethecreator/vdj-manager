@@ -24,7 +24,7 @@ quick-xml = { version = "0.37", features = ["serialize"] }
 walkdir = "2"
 md-5 = "0.10"
 tokio = { version = "1", features = ["full"] }
-trash = "3"
+trash = "5"
 symphonia = { version = "0.5.4", features = ["aac", "adpcm", "alac", "flac", "isomp4", "mkv", "mp3", "ogg", "pcm", "vorbis", "wav"] }
 realfft = "3.4"
 dirs = "6"
