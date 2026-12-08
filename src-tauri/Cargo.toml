@@ -27,7 +27,7 @@ tokio = { version = "1", features = ["full"] }
 trash = "3"
 symphonia = { version = "0.5.4", features = ["aac", "adpcm", "alac", "flac", "isomp4", "mkv", "mp3", "ogg", "pcm", "vorbis", "wav"] }
 realfft = "3.4"
-dirs = "6"
+dirs = "7"
 xmltree = "0.11"
 rusqlite = { version = "0.32", features = ["bundled"] }
 
